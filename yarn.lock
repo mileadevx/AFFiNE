@@ -479,7 +479,7 @@ __metadata:
     react-transition-state: "npm:^2.2.0"
     react-virtuoso: "npm:^4.12.3"
     rxjs: "npm:^7.8.1"
-    semver: "npm:^7.7.2"
+    semver: "npm:^7.8.6"
     ses: "npm:^1.10.0"
     shiki: "npm:^3.7.0"
     socket.io-client: "npm:^4.8.1"
@@ -599,7 +599,7 @@ __metadata:
     nanoid: "npm:^5.0.9"
     next-themes: "npm:^0.4.4"
     rxjs: "npm:^7.8.1"
-    semver: "npm:^7.6.3"
+    semver: "npm:^7.8.6"
     set-cookie-parser: "npm:^2.7.1"
     tree-kill: "npm:^1.2.2"
     ts-node: "npm:^10.9.2"
@@ -805,7 +805,7 @@ __metadata:
     msw: "npm:^2.6.8"
     oxlint: "npm:~1.18.0"
     prettier: "npm:^3.4.2"
-    semver: "npm:^7.6.3"
+    semver: "npm:^7.8.6"
     serve: "npm:^14.2.4"
     typescript: "npm:^5.7.2"
     typescript-eslint: "npm:^8.18.0"
@@ -1029,7 +1029,7 @@ __metadata:
     react-email: "npm:4.0.11"
     reflect-metadata: "npm:^0.2.2"
     rxjs: "npm:^7.8.1"
-    semver: "npm:^7.6.3"
+    semver: "npm:^7.8.6"
     ses: "npm:^1.10.0"
     sinon: "npm:^21.0.0"
     socket.io: "npm:^4.8.1"
@@ -31893,6 +31893,15 @@ __metadata:
   bin:
     semver: bin/semver.js
   checksum: 10/7a24cffcaa13f53c09ce55e05efe25cd41328730b2308678624f8b9f5fc3093fc4d189f47950f0b811ff8f3c3039c24a2c36717ba7961615c682045bf03e1dda
+  languageName: node
+  linkType: hard
+
+"semver@npm:^7.8.6":
+  version: 7.8.6
+  resolution: "semver@npm:7.8.6"
+  bin:
+    semver: bin/semver.js
+  checksum: 10/76fd62a781a9c58464e4d4b1b9c99c404063d8133fff8a0753e66b1bd826bfb720d843664e7ab1268c0fb7134d04df9f3b8788eb2f1000c509648e0eeac03921
   languageName: node
   linkType: hard
 
