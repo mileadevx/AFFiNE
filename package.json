@@ -84,7 +84,7 @@
     "msw": "^2.6.8",
     "oxlint": "~1.18.0",
     "prettier": "^3.4.2",
-    "semver": "^7.6.3",
+    "semver": "^7.8.6",
     "serve": "^14.2.4",
     "typescript": "^5.7.2",
     "typescript-eslint": "^8.18.0",
