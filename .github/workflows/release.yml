@@ -39,7 +39,7 @@ permissions:
 jobs:
   prepare:
     name: Prepare
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     outputs:
       APP_VERSION: ${{ steps.prepare.outputs.APP_VERSION }}
       GIT_SHORT_HASH: ${{ steps.prepare.outputs.GIT_SHORT_HASH }}
@@ -64,7 +64,7 @@ jobs:
 
   image:
     name: Release Docker Image
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     needs:
       - prepare
       - cloud
