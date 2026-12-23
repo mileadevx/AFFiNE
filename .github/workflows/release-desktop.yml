@@ -29,7 +29,7 @@ env:
 
 jobs:
   before-make:
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
     environment: ${{ inputs.build-type }}
     steps:
       - uses: actions/checkout@v4
@@ -411,7 +411,7 @@ jobs:
 
   release:
     needs: [before-make, make-distribution, finalize-installer-windows]
-    runs-on: ubuntu-latest
+    runs-on: [self-hosted, linux, x64]
 
     steps:
       - uses: actions/checkout@v4
